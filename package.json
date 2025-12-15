@@ -1,0 +1,16 @@
+{
+  "name": "goit_js_hw_4_8-9",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel src/index.html"
+  },
+  "keywords": [],
+  "author": "Bodya <bohdansalo31@gmail.com>",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
